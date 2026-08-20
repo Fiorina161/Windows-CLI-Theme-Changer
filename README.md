@@ -6,12 +6,12 @@ Environment variables are uses to chose the wallpaper and Windows Terminal theme
 
 Light mode is dark windows mode and light apps mode, a personnal preference that you can change at will (read comments in `theme.cmd`).
 
-## Variables for the Windows Terminal:
+## Windows Terminal Variables
 
 - TERM_LIGHT_THEME
 - TERM_DARK_THEME
 
-## Variables for the wallpaper file to use:
+## Wallpaper Variables
 
 - WALLPAPER_LIGHT
 - WALLPAPER_DARK
